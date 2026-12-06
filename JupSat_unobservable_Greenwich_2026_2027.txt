@@ -1,0 +1,8 @@
+Found 2390 events.
+Overlap ID=26 with satellite I, event EC between 3:28 and 6:54 on 2026-10-17
+Overlap ID=30 with satellite III, event TR between 2:18 and 5:56 on 2026-10-28
+Overlap ID=35 with satellite III, event SH between 1:29 and 5:05 on 2026-11-04
+Overlap ID=57 with satellite II, event EC between 22:28 and 3:44 on 2026-12-03
+Overlap ID=58 with satellite I, event SH between 1:04 and 3:21 on 2026-12-03
+Overlap ID=67 with satellite III, event SH between 1:14 and 4:51 on 2026-12-17
+Overlap ID=74 with satellite III, event SH between 5:12 and 8:49 on 2026-12-24

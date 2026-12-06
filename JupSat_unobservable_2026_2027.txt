@@ -1,0 +1,27 @@
+Found 2390 events.
+Overlap ID=3 with satellite I, event OC between 21:33 and 0:53 on 2026-05-18
+Overlap ID=5 with satellite I, event OC between 10:33 and 13:50 on 2026-05-21
+Overlap ID=136 with satellite I, event EC between 3:28 and 6:54 on 2026-10-17
+Overlap ID=151 with satellite III, event TR between 2:18 and 5:56 on 2026-10-28
+Overlap ID=154 with satellite II, event TR between 6:26 and 9:19 on 2026-10-30
+Overlap ID=155 with satellite I, event SH between 10:07 and 12:24 on 2026-10-30
+Overlap ID=162 with satellite III, event TR between 6:26 and 10:03 on 2026-11-04
+Overlap ID=173 with satellite III, event TR between 10:29 and 14:05 on 2026-11-11
+Overlap ID=179 with satellite I, event EC between 5:31 and 9:06 on 2026-11-16
+Overlap ID=184 with satellite III, event TR between 14:28 and 18:05 on 2026-11-18
+Overlap ID=193 with satellite III, event TR between 18:23 and 21:59 on 2026-11-25
+Overlap ID=200 with satellite III, event SH between 17:19 and 20:56 on 2026-12-02
+Overlap ID=202 with satellite II, event EC between 22:28 and 3:44 on 2026-12-03
+Overlap ID=203 with satellite I, event SH between 1:04 and 3:21 on 2026-12-03
+Overlap ID=220 with satellite III, event SH between 1:14 and 4:51 on 2026-12-17
+Overlap ID=226 with satellite I, event SH between 17:47 and 20:03 on 2026-12-20
+Overlap ID=230 with satellite III, event SH between 5:12 and 8:49 on 2026-12-24
+Overlap ID=234 with satellite I, event SH between 19:40 and 21:56 on 2026-12-27
+Overlap ID=235 with satellite IV, event TR between 10:19 and 14:54 on 2026-12-28
+Overlap ID=13 with satellite I, event OC between 12:32 and 15:45 on 2026-05-28
+Overlap ID=126 with satellite III, event TR between 17:56 and 21:34 on 2026-10-13
+Overlap ID=140 with satellite III, event SH between 17:33 and 21:09 on 2026-10-20
+Overlap ID=150 with satellite III, event SH between 21:31 and 1:07 on 2026-10-27
+Overlap ID=161 with satellite III, event SH between 1:29 and 5:05 on 2026-11-04
+Overlap ID=218 with satellite II, event EC between 14:18 and 19:24 on 2026-12-13
+Overlap ID=225 with satellite II, event EC between 16:51 and 21:47 on 2026-12-20
